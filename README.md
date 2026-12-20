@@ -138,7 +138,7 @@
 
 - **Персонаж падает под гравитацией.** У `Ninja Idle` стоит `Rigidbody2D` с `Body Type = Dynamic`
   и `gravityScale = 1`, а в сцене нет ни одного пола/статического коллайдера — только
-  `CapsuleCollider2D` на самом персонаже. `PlayerMovement` физику не используется. В Play-режиме
+  `CapsuleCollider2D` на самом персонаже. `PlayerMovement` физику не использует. В Play-режиме
   ниндзя падает вниз за пределы кадра; `Rigidbody2D`/`CapsuleCollider2D` здесь лишние
   (нужен `Kinematic`/`gravityScale = 0` или удаление физики).
 - **Idle-анимация не подключена.** Контроллер называется `Ninja Idle`, но его единственный
